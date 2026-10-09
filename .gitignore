@@ -1,0 +1,19 @@
+# secrets
+.env
+
+# virtual environments and the nested copy
+/env/
+/env_py314_backup/
+/misinformation-detector/
+
+# python cache
+__pycache__/
+*.pyc
+
+# large training data and archives (not used by the running app)
+data/raw/
+data/processed/
+*.zip
+
+# backup copies
+*.bak

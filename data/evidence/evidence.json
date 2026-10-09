@@ -1,0 +1,182 @@
+﻿[
+  {
+    "id": "ev001",
+    "title": "NASA confirms water on sunlit surface of the Moon",
+    "source": "NASA",
+    "date": "2020-10-26",
+    "url": "https://www.nasa.gov/press-release/nasa-s-sofia-discovers-water-on-sunlit-surface-of-moon/",
+    "category": "science",
+    "content": "NASA's SOFIA telescope confirmed water molecules on the sunlit surface of the Moon in Clavius Crater, indicating water may be distributed across the lunar surface rather than confined only to cold shadowed regions."
+  },
+  {
+    "id": "ev002",
+    "title": "5G mobile networks do not spread COVID-19",
+    "source": "World Health Organization",
+    "date": "2020-04-08",
+    "url": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters",
+    "category": "health",
+    "content": "Viruses cannot travel on radio waves or mobile networks. COVID-19 spread in many countries that did not have 5G networks, confirming there is no link between 5G technology and the virus."
+  },
+  {
+    "id": "ev003",
+    "title": "No link between vaccines and autism",
+    "source": "Centers for Disease Control and Prevention (CDC)",
+    "date": "2019-01-01",
+    "url": "https://www.cdc.gov/vaccinesafety/concerns/autism.html",
+    "category": "health",
+    "content": "Multiple large-scale studies have found no link between vaccines, including the MMR vaccine, and autism spectrum disorder. The original 1998 study suggesting a link was retracted due to serious procedural and ethical flaws."
+  },
+  {
+    "id": "ev004",
+    "title": "The Great Wall of China is not visible to the naked eye from space",
+    "source": "NASA",
+    "date": "2005-01-01",
+    "url": "https://www.nasa.gov/vision/space/workinginspace/great_wall.html",
+    "category": "science",
+    "content": "Contrary to popular belief, the Great Wall of China is not visible to the naked eye from low Earth orbit or the Moon without aid. Astronauts have confirmed it is very difficult to see even from low orbit under ideal conditions."
+  },
+  {
+    "id": "ev005",
+    "title": "Humans do not use only 10% of their brains",
+    "source": "Mayo Clinic",
+    "date": "2021-01-01",
+    "url": "https://www.mayoclinic.org/",
+    "category": "science",
+    "content": "Brain imaging studies show that humans use virtually all parts of their brain over the course of a day, and even simple tasks engage multiple brain regions. The '10% myth' has no basis in neuroscience."
+  },
+  {
+    "id": "ev006",
+    "title": "Antibiotics are not effective against viral infections",
+    "source": "Centers for Disease Control and Prevention (CDC)",
+    "date": "2022-01-01",
+    "url": "https://www.cdc.gov/antibiotic-use/",
+    "category": "health",
+    "content": "Antibiotics kill bacteria or stop their growth, but they have no effect on viruses. Using antibiotics for viral illnesses like the common cold or flu does not help and contributes to antibiotic resistance."
+  },
+  {
+    "id": "ev007",
+    "title": "ISRO's Chandrayaan-3 achieved successful soft landing near the Moon's south pole",
+    "source": "Indian Space Research Organisation (ISRO)",
+    "date": "2023-08-23",
+    "url": "https://www.isro.gov.in/Chandrayaan3.html",
+    "category": "science",
+    "content": "India's Chandrayaan-3 mission successfully soft-landed near the lunar south pole on August 23, 2023, making India the first country to achieve a landing in that region and the fourth country overall to soft-land on the Moon."
+  },
+  {
+    "id": "ev008",
+    "title": "World population reached 8 billion in November 2022",
+    "source": "United Nations",
+    "date": "2022-11-15",
+    "url": "https://www.un.org/en/dayof8billion",
+    "category": "demographics",
+    "content": "The United Nations designated November 15, 2022 as the day the global population reached 8 billion people, based on UN population projections and estimates."
+  },
+  {
+    "id": "ev009",
+    "title": "Drinking alcohol does not protect against COVID-19",
+    "source": "World Health Organization",
+    "date": "2020-04-01",
+    "url": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters",
+    "category": "health",
+    "content": "Consuming alcohol does not protect against COVID-19 infection and can increase health risks. Excessive alcohol consumption weakens the immune system and impairs the body's ability to fight infections."
+  },
+  {
+    "id": "ev010",
+    "title": "Ebola virus is not spread through airborne transmission",
+    "source": "World Health Organization",
+    "date": "2021-01-01",
+    "url": "https://www.who.int/health-topics/ebola",
+    "category": "health",
+    "content": "Ebola spreads through direct contact with bodily fluids of an infected person or contaminated materials, not through airborne transmission like the common cold or flu virus."
+  },
+  {
+    "id": "ev011",
+    "title": "The 'eight glasses of water a day' rule is not a strict scientific requirement",
+    "source": "Mayo Clinic",
+    "date": "2020-01-01",
+    "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256",
+    "category": "health",
+    "content": "There is no single scientifically established rule that everyone needs exactly eight glasses of water daily. Fluid needs vary by individual, climate, activity level, and diet, and much fluid intake also comes from food."
+  },
+  {
+    "id": "ev012",
+    "title": "Reserve Bank of India clarifies legal tender status of currency notes",
+    "source": "Reserve Bank of India (RBI)",
+    "date": "2023-01-01",
+    "url": "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=126",
+    "category": "government",
+    "content": "The Reserve Bank of India periodically issues clarifications on the legal tender status of currency notes through official press releases and FAQs, and any change in currency status is announced only through official RBI notifications."
+  },
+  {
+    "id": "ev013",
+    "title": "Mount Everest is Earth's highest mountain above sea level",
+    "source": "National Geographic",
+    "date": "2020-12-08",
+    "url": "https://www.nationalgeographic.com/",
+    "category": "science",
+    "content": "Mount Everest, on the border of Nepal and the Tibet Autonomous Region of China, stands at approximately 8,849 meters (29,032 feet) above sea level, making it the highest point on Earth measured from sea level."
+  },
+  {
+    "id": "ev014",
+    "title": "Climate scientists broadly agree that recent global warming is primarily human-caused",
+    "source": "NASA / IPCC (scientific consensus)",
+    "date": "2021-08-09",
+    "url": "https://climate.nasa.gov/scientific-consensus/",
+    "category": "science",
+    "content": "Multiple independent studies show that the vast majority of actively publishing climate scientists agree that recent global warming trends are extremely likely due to human activities, primarily the emission of greenhouse gases."
+  },
+  {
+    "id": "ev015",
+    "title": "Hand sanitizer with at least 60% alcohol is effective against many viruses including COVID-19",
+    "source": "Centers for Disease Control and Prevention (CDC)",
+    "date": "2021-01-01",
+    "url": "https://www.cdc.gov/handwashing/show-me-the-science-hand-sanitizer.html",
+    "category": "health",
+    "content": "Alcohol-based hand sanitizers containing at least 60% alcohol are effective at reducing the number of germs on hands, including many viruses, when soap and water are not readily available."
+  },
+  {
+    "id": "ev016",
+    "title": "Electronic Voting Machines (EVMs) used in Indian elections undergo technical safeguards, though some groups continue to raise concerns",
+    "source": "Election Commission of India",
+    "date": "2019-01-01",
+    "url": "https://www.eci.gov.in/",
+    "category": "government",
+    "content": "The Election Commission of India states that EVMs are standalone devices not connected to any network and undergo multiple layers of technical checks. This is a topic where the Election Commission's official position and some political/civil-society groups' claims have differed, making it a useful example of contested evidence."
+  },
+  {
+    "id": "ev017",
+    "title": "Vitamin C does not prevent the common cold, though it may modestly reduce its duration",
+    "source": "National Institutes of Health (NIH)",
+    "date": "2021-01-01",
+    "url": "https://ods.od.nih.gov/factsheets/VitaminC-Consumer/",
+    "category": "health",
+    "content": "Research indicates that taking vitamin C regularly does not reduce the incidence of the common cold in the general population, though it may modestly shorten the duration of cold symptoms in some cases."
+  },
+  {
+    "id": "ev018",
+    "title": "Goldfish memory span is longer than a few seconds",
+    "source": "Scientific studies on fish cognition (general science consensus)",
+    "date": "2018-01-01",
+    "url": "https://www.sciencedirect.com/",
+    "category": "science",
+    "content": "Contrary to the popular myth of a 'three-second memory,' studies on goldfish cognition indicate they can retain learned information and associations for weeks or months."
+  },
+  {
+    "id": "ev019",
+    "title": "The Earth orbits the Sun, not the reverse",
+    "source": "NASA",
+    "date": "2020-01-01",
+    "url": "https://www.nasa.gov/solar-system/",
+    "category": "science",
+    "content": "Basic heliocentric astronomy, confirmed through centuries of observation and modern spaceflight, establishes that the Earth and other planets orbit the Sun."
+  },
+  {
+    "id": "ev020",
+    "title": "5G technology operates using non-ionizing radiation, which does not damage DNA the way ionizing radiation does",
+    "source": "World Health Organization",
+    "date": "2020-01-01",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-5g-mobile-networks-and-health",
+    "category": "technology",
+    "content": "5G networks use radio frequencies that are non-ionizing, meaning they do not carry enough energy to damage DNA directly, unlike ionizing radiation such as X-rays. Current evidence has not established adverse health effects from 5G exposure within regulatory limits."
+  }
+]

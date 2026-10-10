@@ -83,7 +83,7 @@ def get_transcript(url: str):
         return {
             "success": False,
             "transcript": "",
-            "error": "Unexpected error: " + str(e),
+            "error": ("YouTube is blocking transcript requests from this server's hosting provider, so video verification is unavailable on the public site. Text claims work normally. Video mode works on a local network, or on a server with a non-cloud IP address, for example through a paid proxy service." if "blocking requests" in str(e) else "Unexpected error: " + str(e)),
             "video_id": video_id
         }
 

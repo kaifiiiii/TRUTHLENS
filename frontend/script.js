@@ -199,7 +199,7 @@ async function verify() {
   } catch (err) {
     stopScan();
     scanPanel.classList.add("hidden");
-    showError(err.message);
+    if (err.message.indexOf("YouTube is blocking") !== -1) { showNotice("Sorry, video verification is not available on this public site. YouTube blocks transcript requests from cloud-hosted servers. Text claims work normally. Video mode works on a local network, or on a server with a non-cloud IP address."); } else { showError(err.message); }
   } finally {
     verifyBtn.disabled = false;
   }

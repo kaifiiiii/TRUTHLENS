@@ -65,8 +65,8 @@ class VerifyVideoResponse(BaseModel):
     results: List[ClaimResult]
 
 
-@app.get("/")
-def root():
+@app.get("/health")
+def health():
     return {"message": "Misinformation Detection API is running."}
 
 
@@ -173,3 +173,8 @@ def verify_video(request: VerifyVideoRequest):
         claims_found=len(claims),
         results=results
     )
+
+from fastapi.staticfiles import StaticFiles
+
+_FRONTEND_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "frontend")
+app.mount("/", StaticFiles(directory=_FRONTEND_DIR, html=True), name="frontend")

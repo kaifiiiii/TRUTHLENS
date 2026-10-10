@@ -1,5 +1,6 @@
-const API_URL_CLAIM = "http://127.0.0.1:8000/verify";
-const API_URL_VIDEO = "http://127.0.0.1:8000/verify-video";
+const API_BASE = (location.port === "5500") ? "http://127.0.0.1:8000" : "";
+const API_URL_CLAIM = API_BASE + "/verify";
+const API_URL_VIDEO = API_BASE + "/verify-video";
 const modeBtns = document.querySelectorAll(".mode-btn");
 const input = document.getElementById("claimInput");
 const inputIcon = document.getElementById("inputIcon");

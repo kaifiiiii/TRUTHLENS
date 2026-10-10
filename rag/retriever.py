@@ -3,7 +3,17 @@ from sentence_transformers import SentenceTransformer
 
 # Load model and DB connection once (not per-call) - these are expensive to initialize
 _model = SentenceTransformer("all-MiniLM-L6-v2")
-_client = chromadb.PersistentClient(path="data/evidence/chroma_db")
+import os
+import shutil
+
+_DB_PATH = "data/evidence/chroma_db"
+if os.environ.get("VERCEL"):
+    # Vercel's project folder is read-only; ChromaDB needs a writable copy in /tmp
+    if not os.path.exists("/tmp/chroma_db"):
+        shutil.copytree(_DB_PATH, "/tmp/chroma_db")
+    _DB_PATH = "/tmp/chroma_db"
+
+_client = chromadb.PersistentClient(path=_DB_PATH)
 _collection = _client.get_or_create_collection(name="evidence_collection")
 
 # Threshold: if the closest match's distance is above this, we treat it as

@@ -1,0 +1,8 @@
+.git
+frontend
+notebooks
+__pycache__
+*.pyc
+.env
+*.bak*
+README.md

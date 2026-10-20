@@ -156,7 +156,7 @@ async function verify() {
   if (looksLikeUrl(value)) {
     const platform = detectUnsupportedPlatform(value);
     if (platform) {
-      showNotice(platform + " content can\x27t be verified here. " + platform + "\x27s terms of service do not permit automated access to its content, so TruthLens does not support it. YouTube is supported because it provides an official way to read video captions.");
+      showNotice(platform + " content can\x27t be verified here. " + platform + "\x27s terms of service do not permit automated access to its content, so Veriquo does not support it. YouTube is supported because it provides an official way to read video captions.");
       return;
     }
     if (currentMode === "text") {
